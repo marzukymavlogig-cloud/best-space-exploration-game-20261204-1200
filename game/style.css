@@ -1,0 +1,21 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #02030a;
+  overflow: hidden;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#screen {
+  display: block;
+  outline: none;
+  cursor: crosshair;
+  box-shadow: 0 0 60px rgba(120, 180, 255, 0.12);
+}
+noscript {
+  color: #cfe0ff;
+  font-family: "Trebuchet MS", sans-serif;
+}
